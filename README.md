@@ -1,2 +1,4 @@
 # synkron_test_repo
-This is a test repo
+
+This repo demonstrate a simple calculator using Python.
+Currently the calculator supports Addition and Subtraction only

@@ -4,6 +4,9 @@ def add(a, b):
 def sub(a, b):
     return a - b
 
+def div(a,b):
+    return a/b
+
 def main():
     a = 10
     b = 20

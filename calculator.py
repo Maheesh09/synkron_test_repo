@@ -1,0 +1,17 @@
+def add(a, b):
+    return a + b
+
+def sub(a, b):
+    return a - b
+
+def main():
+    a = 10
+    b = 20
+
+    sum = add(a, b)
+    dif = sub(a, b)
+
+    print(sum)
+    print(dif)
+
+main()

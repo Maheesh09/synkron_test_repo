@@ -13,6 +13,9 @@ def mul(a,b):
 def sqr(a,b):
     return a^b
 
+def subdown(a,b):
+    return b-a
+
 def main():
     a = 10
     b = 20

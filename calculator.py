@@ -10,6 +10,9 @@ def div(a,b):
 def mul(a,b):
     return a*b
 
+def sqr(a,b):
+    return a^b
+
 def main():
     a = 10
     b = 20

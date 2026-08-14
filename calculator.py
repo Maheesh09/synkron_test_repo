@@ -23,8 +23,11 @@ def main():
     sum = add(a, b)
     dif = sub(a, b)
     mul = mul(a,b)
+    div = div(a,b)
 
     print(sum)
     print(dif)
+    print(mul)
+    print(div)
 
 main()

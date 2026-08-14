@@ -25,11 +25,13 @@ def main():
     mul = mul(a,b)
     div = div(a,b)
     sqr = sqr(a,b)
+    sub2 = sub2(a,b)
 
     print(sum)
     print(dif)
     print(mul)
     print(div)
     print(sqr)
+    printf(sub2)
 
 main()

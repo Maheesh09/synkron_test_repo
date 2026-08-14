@@ -13,12 +13,16 @@ def mul(a,b):
 def sqr(a,b):
     return a^b
 
+def sub2(a,b):
+    return b-a
+
 def main():
     a = 10
     b = 20
 
     sum = add(a, b)
     dif = sub(a, b)
+    mul = mul(a,b)
 
     print(sum)
     print(dif)
